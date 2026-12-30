@@ -8,6 +8,10 @@ Qualimap generates quality reports from sequencing alignments and read counts fo
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Graphical Interface](#graphical-interface) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+**Qualimap 2.3** provides `qualimap` for command-line quality reports, including BAM QC and RNA-seq QC. Select `qualimap-gui` after the TAFFISH launcher for the Java desktop in a browser. Keep the session on localhost and use `--password` to require a VNC password.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
